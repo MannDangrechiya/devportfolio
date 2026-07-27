@@ -4,7 +4,7 @@ import { PROJECTS } from '../data';
 import { Github, ExternalLink, X } from 'lucide-react';
 import { Project } from '../types';
 
-const CATEGORIES = ['All', 'Full Stack', 'Mobile', 'AI/Web3'];
+const CATEGORIES = ['All', 'Full Stack', 'Mobile'];
 
 export function Projects() {
   const [activeCategory, setActiveCategory] = useState('All');

@@ -1,4 +1,5 @@
-import { Github, Linkedin, Twitter, ArrowUp } from 'lucide-react';
+import { ArrowUp } from 'lucide-react';
+import { PERSONAL_INFO } from '../data';
 
 export function Footer() {
   const scrollToTop = () => {
@@ -10,22 +11,29 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="text-[10px] text-slate-500 uppercase tracking-widest font-mono">
-            v2.4.0
+            {PERSONAL_INFO.name}
           </div>
           
           <div className="text-slate-500 text-[10px] uppercase tracking-widest">
-            © {new Date().getFullYear()} Julian.dev — All rights reserved.
+            © {new Date().getFullYear()} {PERSONAL_INFO.name} — All rights reserved.
           </div>
 
           <div className="flex items-center gap-6">
-            <a href="#" className="text-[10px] text-slate-500 hover:text-cyan-400 transition-colors uppercase tracking-widest">
+            <a 
+              href={PERSONAL_INFO.github} 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="text-[10px] text-slate-500 hover:text-cyan-400 transition-colors uppercase tracking-widest"
+            >
               GitHub
             </a>
-            <a href="#" className="text-[10px] text-slate-500 hover:text-cyan-400 transition-colors uppercase tracking-widest">
+            <a 
+              href={PERSONAL_INFO.linkedin} 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="text-[10px] text-slate-500 hover:text-cyan-400 transition-colors uppercase tracking-widest"
+            >
               LinkedIn
-            </a>
-            <a href="#" className="text-[10px] text-slate-500 hover:text-cyan-400 transition-colors uppercase tracking-widest">
-              Twitter
             </a>
             
             <button 

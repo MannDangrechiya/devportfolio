@@ -15,6 +15,9 @@ export interface Skill {
   category: string;
   icon: any;
   level: number;
+  proficiency?: 'Expert' | 'Advanced' | 'Proficient';
+  description?: string;
+  highlights?: string[];
 }
 
 export interface ExperienceRecord {
@@ -25,3 +28,19 @@ export interface ExperienceRecord {
   achievements: string[];
   technologies: string[];
 }
+
+export interface EducationRecord {
+  id: string;
+  degree: string;
+  institution: string;
+  location: string;
+  period: string;
+  details: string;
+}
+
+export interface Certification {
+  id: string;
+  title: string;
+  issuer: string;
+}
+

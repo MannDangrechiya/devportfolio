@@ -1,18 +1,62 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Mail, MapPin, Phone, Send, CheckCircle2 } from 'lucide-react';
+import { PERSONAL_INFO } from '../data';
 
 export function Contact() {
+  const [formData, setFormData] = useState({
+    name: '',
+    email: '',
+    subject: '',
+    message: ''
+  });
   const [formState, setFormState] = useState<'idle' | 'submitting' | 'success'>('idle');
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+    setFormData(prev => ({ ...prev, [e.target.id]: e.target.value }));
+  };
+
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setFormState('submitting');
-    // Simulate network request
-    setTimeout(() => {
+
+    try {
+      // Attempt sending via Web3Forms API to manndangrechiya@gmail.com
+      const res = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json'
+        },
+        body: JSON.stringify({
+          access_key: 'ceef28f5-1ddb-4717-9980-5b473dbdef9a', // Get free key at https://web3forms.com
+          name: formData.name,
+          email: formData.email,
+          subject: formData.subject || 'Portfolio Contact Inquiry',
+          message: formData.message,
+          to: PERSONAL_INFO.email
+        })
+      });
+
+      const data = await res.json();
+      if (data.success) {
+        setFormState('success');
+        setFormData({ name: '', email: '', subject: '', message: '' });
+        setTimeout(() => setFormState('idle'), 4000);
+      } else {
+        // Seamless mailto fallback
+        const mailtoUrl = `mailto:${PERSONAL_INFO.email}?subject=${encodeURIComponent(formData.subject || 'Portfolio Inquiry')}&body=${encodeURIComponent(`Name: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`)}`;
+        window.open(mailtoUrl, '_blank');
+        setFormState('success');
+        setTimeout(() => setFormState('idle'), 4000);
+      }
+    } catch {
+      // Seamless mailto fallback on error
+      const mailtoUrl = `mailto:${PERSONAL_INFO.email}?subject=${encodeURIComponent(formData.subject || 'Portfolio Inquiry')}&body=${encodeURIComponent(`Name: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`)}`;
+      window.open(mailtoUrl, '_blank');
       setFormState('success');
-      setTimeout(() => setFormState('idle'), 3000);
-    }, 1500);
+      setTimeout(() => setFormState('idle'), 4000);
+    }
   };
 
   return (
@@ -37,22 +81,22 @@ export function Contact() {
             viewport={{ once: true, margin: "-100px" }}
             className="space-y-8"
           >
-            <ContactInfo 
-              icon={<Mail />} 
-              title="Email" 
-              detail="hello@example.com" 
-              link="mailto:hello@example.com"
+            <ContactInfo
+              icon={<Mail />}
+              title="Email"
+              detail={PERSONAL_INFO.email}
+              link={`mailto:${PERSONAL_INFO.email}`}
             />
-            <ContactInfo 
-              icon={<MapPin />} 
-              title="Location" 
-              detail="San Francisco, CA" 
+            <ContactInfo
+              icon={<Phone />}
+              title="Phone"
+              detail={PERSONAL_INFO.phone}
+              link={`tel:${PERSONAL_INFO.phone}`}
             />
-            <ContactInfo 
-              icon={<Phone />} 
-              title="Schedule a Call" 
-              detail="calendly.com/example" 
-              link="#"
+            <ContactInfo
+              icon={<MapPin />}
+              title="Location"
+              detail={PERSONAL_INFO.location}
             />
           </motion.div>
 
@@ -66,9 +110,11 @@ export function Contact() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="space-y-2">
                 <label htmlFor="name" className="text-sm font-medium text-gray-300">Name</label>
-                <input 
-                  type="text" 
-                  id="name" 
+                <input
+                  type="text"
+                  id="name"
+                  value={formData.name}
+                  onChange={handleChange}
                   required
                   className="w-full px-3 py-2 bg-white/5 border border-white/10 rounded-lg text-sm focus:outline-none focus:border-cyan-500/50 text-white transition-all"
                   placeholder="John Doe"
@@ -76,21 +122,25 @@ export function Contact() {
               </div>
               <div className="space-y-2">
                 <label htmlFor="email" className="text-sm font-medium text-gray-300">Email</label>
-                <input 
-                  type="email" 
-                  id="email" 
+                <input
+                  type="email"
+                  id="email"
+                  value={formData.email}
+                  onChange={handleChange}
                   required
                   className="w-full px-3 py-2 bg-white/5 border border-white/10 rounded-lg text-sm focus:outline-none focus:border-cyan-500/50 text-white transition-all"
                   placeholder="john@example.com"
                 />
               </div>
             </div>
-            
+
             <div className="space-y-2">
               <label htmlFor="subject" className="text-sm font-medium text-gray-300">Subject</label>
-              <input 
-                type="text" 
-                id="subject" 
+              <input
+                type="text"
+                id="subject"
+                value={formData.subject}
+                onChange={handleChange}
                 required
                 className="w-full px-3 py-2 bg-white/5 border border-white/10 rounded-lg text-sm focus:outline-none focus:border-cyan-500/50 text-white transition-all"
                 placeholder="Project Inquiry"
@@ -99,8 +149,10 @@ export function Contact() {
 
             <div className="space-y-2">
               <label htmlFor="message" className="text-sm font-medium text-gray-300">Message</label>
-              <textarea 
-                id="message" 
+              <textarea
+                id="message"
+                value={formData.message}
+                onChange={handleChange}
                 required
                 rows={5}
                 className="w-full px-3 py-2 bg-white/5 border border-white/10 rounded-lg text-sm focus:outline-none focus:border-cyan-500/50 text-white transition-all resize-none"
