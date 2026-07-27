@@ -1,0 +1,6 @@
+{
+  "name": "DevPortfolio",
+  "description": "A modern personal portfolio website built with React, Tailwind CSS, and Framer Motion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
