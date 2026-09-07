@@ -35,13 +35,13 @@ export const SKILLS: Skill[] = [
     highlights: ['Async / Streams', 'OOP Patterns', 'Null Safety', 'Mixins & Generics']
   },
   { 
-    name: 'Provider & GetX', 
+    name: 'Riverpod, Provider & GetX', 
     category: 'State Management', 
     icon: Layout, 
-    level: 90,
+    level: 92,
     proficiency: 'Expert',
-    description: 'Predictable state management and dependency injection patterns for scalable Flutter applications.',
-    highlights: ['Reactive State', 'Dependency Injection', 'Route Management', 'Clean Data Flow']
+    description: 'Predictable state management, compile-safe dependency injection, and reactive patterns for enterprise Flutter apps.',
+    highlights: ['Riverpod Providers', 'Reactive State', 'Dependency Injection', 'Clean Architecture']
   },
   { 
     name: 'Firebase Services', 
@@ -97,11 +97,64 @@ export const SKILLS: Skill[] = [
     description: 'Deploying Flutter Web apps and landing pages to high-speed CDN hosting with custom domains.',
     highlights: ['Firebase Hosting', 'GitHub Pages', 'APK Build Release', 'Web Deployment']
   },
+  { 
+    name: 'Flame Engine & 3D Rive Animations', 
+    category: 'Game Dev & 3D Graphics', 
+    icon: Cpu, 
+    level: 88,
+    proficiency: 'Advanced',
+    description: 'Interactive 2D/3D game development and rendering using Flame Engine, Rive 3D, and custom Flutter shaders.',
+    highlights: ['Flame Engine', 'Rive 3D & 2D', 'Custom Shaders', 'Physics & Audio']
+  },
 ];
 
 export const PROJECTS: Project[] = [
   {
     id: '1',
+    title: 'CineVault OS',
+    description: 'Personal entertainment knowledge platform and media operating system with an offline-first Flutter mobile client.',
+    longDescription: 'Architected and engineered an intelligent entertainment knowledge operating system featuring an offline-first Flutter 3.24+ mobile client, Next.js 15 web app, and FastAPI backend. Built with Drift (SQLite) local caching, Riverpod reactive state management, secure token storage, and high-performance background sync.',
+    image: 'https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&q=80&w=1000',
+    tags: ['Flutter', 'Riverpod', 'Drift SQLite', 'Dio', 'FastAPI', 'Offline-First'],
+    category: 'Full Stack',
+    demoUrl: '#',
+    githubUrl: 'https://github.com/MannDangrechiya',
+  },
+  {
+    id: '2',
+    title: 'Pixovo Mobile',
+    description: 'Production photo book and print product design application with interactive gesture canvas and in-app checkout.',
+    longDescription: 'Developed a feature-rich commercial mobile application for designing and purchasing customized photobooks and print products. Engineered a multi-touch canvas utilizing matrix gesture detection, dynamic image cropping, native photo manager integration, Razorpay payment gateway, and GoRouter navigation.',
+    image: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&q=80&w=1000',
+    tags: ['Flutter', 'Riverpod', 'Razorpay', 'GoRouter', 'Dio', 'Image Processing'],
+    category: 'Mobile',
+    demoUrl: '#',
+    githubUrl: 'https://github.com/MannDangrechiya',
+  },
+  {
+    id: '3',
+    title: 'Revolt RV400 BLE Platform',
+    description: 'Production-grade Flutter BLE SDK and companion app for real-time telemetry from Revolt RV400 electric motorcycles.',
+    longDescription: 'Engineered a production-grade Flutter Bluetooth Low Energy (BLE) SDK and diagnostic platform to discover, authenticate, and stream real-time vehicle metrics (battery state of charge, RPM, temperature, telemetry packets) from Revolt RV400 electric motorcycles with offline SQLite logging.',
+    image: 'https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&q=80&w=1000',
+    tags: ['Flutter', 'Dart', 'BLE', 'Flutter Blue Plus', 'IoT', 'Clean Architecture'],
+    category: 'Mobile',
+    demoUrl: '#',
+    githubUrl: 'https://github.com/MannDangrechiya/revolt_ble_sdk',
+  },
+  {
+    id: '4',
+    title: '3D Cyber Runner (Flutter Flame)',
+    description: 'Interactive 3D endless runner game built entirely in Flutter with Flame Engine & Rive 3D.',
+    longDescription: 'Created a cross-platform 3D runner game utilizing Flutter, Flame Engine, custom GLSL shaders, and real-time audio synthesis. Implemented smooth 60fps rendering, collision physics, and high-score leaderboards using Firebase.',
+    image: 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&q=80&w=1000',
+    tags: ['Flutter', 'Flame Engine', 'Rive 3D', 'Shaders'],
+    category: 'Game Dev & 3D',
+    demoUrl: '#',
+    githubUrl: 'https://github.com/MannDangrechiya',
+  },
+  {
+    id: '5',
     title: 'Salon Booking App',
     description: 'Mobile application for booking salon services with real-time slot availability.',
     longDescription: 'Developed a mobile application for booking salon services with real-time availability. Implemented user authentication, appointment scheduling, and booking management using Firebase. Designed responsive UI and optimized user experience for seamless navigation.',
@@ -112,7 +165,7 @@ export const PROJECTS: Project[] = [
     githubUrl: 'https://github.com/MannDangrechiya',
   },
   {
-    id: '2',
+    id: '6',
     title: 'Fruit POS System',
     description: 'Point of Sale application for fruit vendors to manage sales, billing, and inventory efficiently.',
     longDescription: 'Built a Point of Sale (POS) application for fruit vendors to manage sales and billing efficiently. Integrated Firebase for real-time data storage and transaction management. Implemented features like product listing, price calculation, and order summary generation.',
@@ -123,7 +176,7 @@ export const PROJECTS: Project[] = [
     githubUrl: 'https://github.com/MannDangrechiya',
   },
   {
-    id: '3',
+    id: '7',
     title: 'Universal Calculator',
     description: 'Multi-functional calculator application with arithmetic, scientific operations, and clean UI.',
     longDescription: 'Developed a multi-functional calculator application with a clean and responsive UI. Implemented various calculation features including basic arithmetic, scientific operations, and real-time result updates with efficient input handling.',
