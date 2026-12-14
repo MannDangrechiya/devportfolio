@@ -10,12 +10,12 @@ export function Experience() {
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-100px" }}
+          viewport={{ once: true, amount: 0.1 }}
           className="mb-16"
         >
           <h2 className="text-3xl md:text-5xl font-bold text-white mb-6">Experience & Education</h2>
           <p className="text-gray-400 text-lg">
-            My professional internship experience, academic background, and technical certifications.
+            My production engineering work, internship experience, academic background, and certifications.
           </p>
         </motion.div>
 
@@ -33,7 +33,7 @@ export function Experience() {
                   key={exp.id}
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, margin: "-100px" }}
+                  viewport={{ once: true, amount: 0.1 }}
                   transition={{ duration: 0.5, delay: index * 0.1 }}
                   className={`relative flex flex-col md:flex-row gap-8 md:gap-16 ${
                     index % 2 === 0 ? 'md:flex-row-reverse' : ''

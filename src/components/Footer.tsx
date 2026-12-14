@@ -35,6 +35,14 @@ export function Footer() {
             >
               LinkedIn
             </a>
+            <a 
+              href={PERSONAL_INFO.pubDev} 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="text-[10px] text-slate-500 hover:text-cyan-400 transition-colors uppercase tracking-widest"
+            >
+              pub.dev
+            </a>
             
             <button 
               onClick={scrollToTop}

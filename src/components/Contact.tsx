@@ -65,7 +65,7 @@ export function Contact() {
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-100px" }}
+          viewport={{ once: true, amount: 0.1 }}
           className="mb-16"
         >
           <h2 className="text-3xl md:text-5xl font-bold text-white mb-6">Let's Connect</h2>
@@ -78,7 +78,7 @@ export function Contact() {
           <motion.div
             initial={{ opacity: 0, x: -20 }}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
+            viewport={{ once: true, amount: 0.1 }}
             className="space-y-8"
           >
             <ContactInfo
@@ -103,7 +103,7 @@ export function Contact() {
           <motion.form
             initial={{ opacity: 0, x: 20 }}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
+            viewport={{ once: true, amount: 0.1 }}
             onSubmit={handleSubmit}
             className="backdrop-blur-md bg-white/5 border border-white/10 p-8 rounded-3xl flex flex-col gap-6"
           >

@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'motion/react';
-import { Github, Linkedin, Mail, ArrowRight, Phone, Download, FileText } from 'lucide-react';
+import { Github, Linkedin, Mail, ArrowRight, Phone, Download, FileText, Package } from 'lucide-react';
 import { PERSONAL_INFO } from '../data';
 
 export function Hero() {
@@ -74,6 +74,7 @@ export function Hero() {
             >
               <SocialLink href={PERSONAL_INFO.github} icon={<Github className="w-5 h-5" />} label="GitHub" target="_blank" />
               <SocialLink href={PERSONAL_INFO.linkedin} icon={<Linkedin className="w-5 h-5" />} label="LinkedIn" target="_blank" />
+              <SocialLink href={PERSONAL_INFO.pubDev} icon={<Package className="w-5 h-5" />} label="pub.dev Packages" target="_blank" />
               <SocialLink href={`mailto:${PERSONAL_INFO.email}`} icon={<Mail className="w-5 h-5" />} label="Email" />
               <SocialLink href={`tel:${PERSONAL_INFO.phone}`} icon={<Phone className="w-5 h-5" />} label="Phone" />
             </motion.div>

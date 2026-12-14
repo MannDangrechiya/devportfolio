@@ -10,6 +10,20 @@ export interface Project {
   githubUrl?: string;
 }
 
+export interface DartPackage {
+  id: string;
+  name: string;
+  version: string;
+  description: string;
+  pubUrl: string;
+  repoUrl: string;
+  category: 'Core & Architecture' | 'Networking' | 'Testing & Quality' | 'UI & Widgets';
+  pubPoints: number;
+  testsCount: number;
+  highlights: string[];
+  status: 'Stable' | 'Published';
+}
+
 export interface Skill {
   name: string;
   category: string;
@@ -43,4 +57,3 @@ export interface Certification {
   title: string;
   issuer: string;
 }
-

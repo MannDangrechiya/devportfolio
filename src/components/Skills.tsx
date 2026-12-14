@@ -6,10 +6,7 @@ import { Search, Sparkles, X, ChevronRight, Cpu, Zap, CheckCircle2 } from 'lucid
 
 const CATEGORIES = [
   'All',
-  'Mobile & Frameworks',
-  'State Management',
-  'Backend & Database',
-  'Tools & Deployment'
+  ...Array.from(new Set(SKILLS.map(skill => skill.category)))
 ];
 
 export function Skills() {
@@ -60,7 +57,7 @@ export function Skills() {
         <motion.div
           initial={{ opacity: 0, y: 25 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-100px" }}
+          viewport={{ once: true, amount: 0.1 }}
           transition={{ duration: 0.6 }}
           className="mb-14 text-center md:text-left flex flex-col md:flex-row md:items-end justify-between gap-6"
         >
@@ -84,8 +81,8 @@ export function Skills() {
               <div className="text-[11px] text-gray-400 font-medium">Flutter Mastery</div>
             </div>
             <div className="p-3.5 rounded-2xl bg-white/[0.03] border border-white/10 backdrop-blur-md text-center">
-              <div className="text-xl md:text-2xl font-bold text-purple-400 font-mono">9+</div>
-              <div className="text-[11px] text-gray-400 font-medium">Core Tech Stack</div>
+              <div className="text-xl md:text-2xl font-bold text-purple-400 font-mono">6</div>
+              <div className="text-[11px] text-gray-400 font-medium">pub.dev Packages</div>
             </div>
             <div className="p-3.5 rounded-2xl bg-white/[0.03] border border-white/10 backdrop-blur-md text-center">
               <div className="text-xl md:text-2xl font-bold text-teal-400 font-mono">100%</div>
