@@ -77,16 +77,16 @@ export function Skills() {
           {/* Quick Metrics Bar */}
           <div className="grid grid-cols-3 gap-3 self-center md:self-end w-full md:w-auto">
             <div className="p-3.5 rounded-2xl bg-white/[0.03] border border-white/10 backdrop-blur-md text-center">
-              <div className="text-xl md:text-2xl font-bold text-cyan-400 font-mono">95%</div>
-              <div className="text-[11px] text-gray-400 font-medium">Flutter Mastery</div>
+              <div className="text-xl md:text-2xl font-bold text-cyan-400 font-mono">25+</div>
+              <div className="text-[11px] text-gray-400 font-medium">Internal Builds Shipped</div>
             </div>
             <div className="p-3.5 rounded-2xl bg-white/[0.03] border border-white/10 backdrop-blur-md text-center">
               <div className="text-xl md:text-2xl font-bold text-purple-400 font-mono">6</div>
               <div className="text-[11px] text-gray-400 font-medium">pub.dev Packages</div>
             </div>
             <div className="p-3.5 rounded-2xl bg-white/[0.03] border border-white/10 backdrop-blur-md text-center">
-              <div className="text-xl md:text-2xl font-bold text-teal-400 font-mono">100%</div>
-              <div className="text-[11px] text-gray-400 font-medium">Cross-Platform</div>
+              <div className="text-xl md:text-2xl font-bold text-teal-400 font-mono">160/160</div>
+              <div className="text-[11px] text-gray-400 font-medium">pub.dev Points Each</div>
             </div>
           </div>
         </motion.div>
@@ -197,22 +197,10 @@ export function Skills() {
                           {skill.name}
                           <ChevronRight className="w-4 h-4 text-gray-500 opacity-0 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all" />
                         </h3>
-                        <span className="text-xs font-mono font-bold text-cyan-400">{skill.level}%</span>
                       </div>
 
                       <div className="text-xs text-gray-400 font-medium mb-3">
                         {skill.category}
-                      </div>
-
-                      {/* Animated Progress Meter */}
-                      <div className="h-1.5 w-full bg-white/10 rounded-full overflow-hidden mb-4">
-                        <motion.div 
-                          initial={{ width: 0 }}
-                          whileInView={{ width: `${skill.level}%` }}
-                          viewport={{ once: true }}
-                          transition={{ duration: 1, delay: 0.1 }}
-                          className="h-full bg-gradient-to-r from-cyan-400 to-indigo-500 rounded-full"
-                        />
                       </div>
 
                       {/* Description Excerpt */}
@@ -283,20 +271,6 @@ export function Skills() {
                     )}
                   </div>
                   <h3 className="text-2xl font-bold text-white mt-0.5">{selectedSkill.name}</h3>
-                </div>
-              </div>
-
-              {/* Meter */}
-              <div className="mb-6 bg-white/[0.03] p-4 rounded-2xl border border-white/5">
-                <div className="flex items-center justify-between text-xs font-mono text-gray-300 mb-2">
-                  <span>PROFICIENCY INDEX</span>
-                  <span className="text-cyan-400 font-bold">{selectedSkill.level}%</span>
-                </div>
-                <div className="h-2 w-full bg-white/10 rounded-full overflow-hidden">
-                  <div 
-                    className="h-full bg-gradient-to-r from-cyan-400 to-indigo-500 rounded-full transition-all duration-1000"
-                    style={{ width: `${selectedSkill.level}%` }}
-                  />
                 </div>
               </div>
 

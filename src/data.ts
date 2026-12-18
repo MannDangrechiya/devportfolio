@@ -44,7 +44,7 @@ export const SKILLS: Skill[] = [
     category: 'Mobile & Frameworks',
     icon: Smartphone,
     level: 95,
-    proficiency: 'Expert',
+    proficiency: 'Advanced',
     description:
       'Cross-platform app development for Android, iOS, Windows, and Web with custom widget systems, responsive layouts, and 60fps UI.',
     highlights: ['Android & iOS Apps', 'Custom Canvas & 3D Flipbook', 'Clean Architecture', 'Responsive Layouts'],
@@ -54,7 +54,7 @@ export const SKILLS: Skill[] = [
     category: 'Mobile & Frameworks',
     icon: Code2,
     level: 95,
-    proficiency: 'Expert',
+    proficiency: 'Advanced',
     description:
       'Strongly-typed Dart engineering, zero-dependency pub.dev packages, Freezed code generation, and pure-Dart binary/hardware protocols.',
     highlights: ['6 pub.dev Packages', 'Freezed & Codegen', 'Async / Streams', 'Pure Dart Protocols'],
@@ -64,7 +64,7 @@ export const SKILLS: Skill[] = [
     category: 'State Management',
     icon: Layout,
     level: 92,
-    proficiency: 'Expert',
+    proficiency: 'Advanced',
     description:
       'Predictable state management, compile-safe dependency injection, and reactive offline-first state patterns for production apps.',
     highlights: ['Riverpod & Codegen', 'GetX Controllers', 'Provider', 'Dependency Injection'],
@@ -74,7 +74,7 @@ export const SKILLS: Skill[] = [
     category: 'Tools & Deployment',
     icon: Zap,
     level: 90,
-    proficiency: 'Advanced',
+    proficiency: 'Proficient',
     description:
       'Over-the-air (OTA) Dart code push updates for production Flutter apps, enabling rapid bug fixes and instant patches without store review delays.',
     highlights: ['OTA Dart Patches', 'Release Channels', 'Patch Verification', 'Production Hotfixes'],
@@ -84,7 +84,7 @@ export const SKILLS: Skill[] = [
     category: 'Backend & Database',
     icon: Database,
     level: 90,
-    proficiency: 'Advanced',
+    proficiency: 'Proficient',
     description:
       'Local-first persistence with type-safe Drift SQLite, offline mutation queues, duplicate collision detection, and background cloud sync.',
     highlights: ['Drift (SQLite)', 'Offline Sync Queue', 'Conflict Resolution', 'Persistent Disk Cache'],
@@ -94,7 +94,7 @@ export const SKILLS: Skill[] = [
     category: 'Mobile & Frameworks',
     icon: Bluetooth,
     level: 88,
-    proficiency: 'Advanced',
+    proficiency: 'Proficient',
     description:
       'Direct Dart & Python hardware integration: Bluetooth Low Energy telemetry SDKs, ESC/POS thermal printing over TCP, RJ11 cash drawers, barcode scanners, and weighing scales.',
     highlights: ['BLE (flutter_blue_plus)', 'ESC/POS TCP Printing', 'Barcode Wedge / Scale', 'HCI Snoop Analysis'],
@@ -104,7 +104,7 @@ export const SKILLS: Skill[] = [
     category: 'Backend & Database',
     icon: Cloud,
     level: 90,
-    proficiency: 'Advanced',
+    proficiency: 'Proficient',
     description:
       'Cloud backends with Firebase Auth, Firestore, Cloud Functions, Crashlytics, FCM, and direct AWS S3 media upload pipelines.',
     highlights: ['Firebase Auth & Firestore', 'Cloud Functions & FCM', 'AWS S3 Uploads', 'Multi-Tenant Rules'],
@@ -114,7 +114,7 @@ export const SKILLS: Skill[] = [
     category: 'Backend & Database',
     icon: Server,
     level: 86,
-    proficiency: 'Advanced',
+    proficiency: 'Proficient',
     description:
       'End-to-end backend and web development with FastAPI, PostgreSQL, Next.js 15/16, Medusa 2.22, Dio, and Dockerized deployments.',
     highlights: ['FastAPI & PostgreSQL', 'Next.js 15 / 16', 'Medusa 2.22 & Razorpay', 'Dio & REST APIs'],
@@ -124,7 +124,7 @@ export const SKILLS: Skill[] = [
     category: 'Tools & Deployment',
     icon: GitBranch,
     level: 90,
-    proficiency: 'Advanced',
+    proficiency: 'Proficient',
     description:
       'Automated GitHub Actions CI pipelines, widget/unit/integration testing suites, Docker Compose, Caddy/Nginx, and Firebase/GitHub Pages hosting.',
     highlights: ['GitHub Actions CI', 'Unit & Widget Tests', 'Docker & Caddy/Nginx', 'Android & Web Releases'],
@@ -134,7 +134,7 @@ export const SKILLS: Skill[] = [
     category: 'Mobile & Frameworks',
     icon: Cpu,
     level: 85,
-    proficiency: 'Advanced',
+    proficiency: 'Proficient',
     description:
       'Interactive 2D/3D game loops, Rive animations, and custom GLSL shaders inside Flutter.',
     highlights: ['Flame Engine', 'Rive 3D & 2D', 'GLSL Shaders', 'Collision Physics'],
@@ -306,9 +306,9 @@ export const PROJECTS: Project[] = [
 export const EXPERIENCE: ExperienceRecord[] = [
   {
     id: '1',
-    role: 'Flutter Developer',
+    role: 'Flutter Developer Intern',
     company: 'PrintDeed · Gandhinagar, Gujarat',
-    period: 'Jul 2026 – Present',
+    period: 'Jul 2026 – Dec 2026',
     achievements: [
       'Developing Pixovo, a production photo book printing app where customers import photos from their device, Google Photos, or Facebook, then order prints with FedEx shipping and Authorize.Net payment checkout.',
       'Built the interactive photo book editor featuring collage layouts, drag-and-drop page reordering, text overlays, background colors, and a 3D flipbook preview.',
