@@ -32,8 +32,8 @@ export const PERSONAL_INFO = {
   github: 'https://github.com/MannDangrechiya',
   linkedin: 'https://www.linkedin.com/in/mann-dangrechiya-b00276254/',
   pubDev: 'https://pub.dev/packages?q=MannDangrechiya',
-  resumeUrl: '/resume.pdf',
-  avatarUrl: '/profile1.png',
+  resumeUrl: './resume.pdf',
+  avatarUrl: './profile1.png',
   objective:
     'Passionate and hands-on Flutter developer with production experience at a print-tech startup, building cross-platform apps end to end—from social photo import, payment checkout flows, and Shorebird OTA code-push releases to offline-first Drift SQLite sync and BLE/POS hardware integration. Author of 6 published Dart & Flutter packages on pub.dev (each scoring 160/160 pub points) alongside full-stack Next.js, FastAPI, and Medusa commerce platforms.',
 };
